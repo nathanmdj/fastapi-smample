@@ -1,0 +1,22 @@
+# FastAPI Educational Template - Dependencies
+# ==========================================
+
+# Core FastAPI framework
+fastapi==0.104.1
+
+# ASGI server for running the application
+uvicorn[standard]==0.24.0
+
+# Data validation and settings management using Python type hints
+pydantic==2.5.0
+
+# Optional: Additional useful packages for development
+# python-multipart==0.0.6  # For handling file uploads and form data
+# python-jose[cryptography]==3.3.0  # For JWT tokens (if you add auth later)
+# passlib[bcrypt]==1.7.4  # For password hashing (if you add auth later)
+
+# Development dependencies (optional)
+# pytest==7.4.3  # For testing
+# httpx==0.25.2  # For testing HTTP requests
+# black==23.11.0  # Code formatter
+# isort==5.12.0  # Import sorter
